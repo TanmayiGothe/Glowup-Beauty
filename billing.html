@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Billing | GlowUp Beauty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1 class="logo">GlowUp Beauty</h1>
+</nav>
+
+<section class="feedback">
+    <h2>Billing Details</h2>
+
+    <form onsubmit="placeOrder(event)">
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Address" required>
+        <input type="text" placeholder="City" required>
+        <input type="number" placeholder="Pincode" required>
+        <button type="submit">Place Order</button>
+    </form>
+
+    <p id="orderMsg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

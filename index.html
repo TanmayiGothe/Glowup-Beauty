@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GlowUp Beauty | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav>
+    <h1 class="logo">GlowUp Beauty</h1>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Unleash Your Beauty</h1>
+        <p>Premium makeup kits for every glow</p>
+    </div>
+</section>
+
+<!-- Featured Products -->
+<section class="products">
+    <h2>Featured Makeup Kits</h2>
+<input type="text" id="searchInput" placeholder="Search products..."
+onkeyup="searchProducts()" class="search">
+
+
+    <div class="product-grid">
+        <div class="card">
+            <img src="https://i.pinimg.com/1200x/0e/41/4e/0e414e3c44cb993512269f25c0f564ef.jpg">
+            <h3>Rose Gold Kit</h3>
+            <p>₹1999</p>
+            <button onclick="addToCart('Rose Gold Kit', 1999)">Add to Cart</button>
+        </div>
+
+        <div class="product-grid">
+
+<div class="card">
+<img src="https://media.craiyon.com/2025-04-08/nXpJGjCdSFWhMvcZJU0pmw.webp">
+<h3>Luxury Makeup Kit</h3>
+<p>₹2499</p>
+<button onclick="addToCart('Luxury Makeup Kit', 2499)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://static.vecteezy.com/system/resources/previews/055/361/330/non_2x/colorful-eyeshadow-palette-showing-vibrant-pigments-for-professional-makeup-photo.jpg">
+<h3>Professional Palette</h3>
+<p>₹1899</p>
+<button onclick="addToCart('Professional Palette', 1899)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/736x/95/ae/9b/95ae9b83d45e8f14c213948ba6cfebb7.jpg">
+<h3>Daily Nude Set</h3>
+<p>₹1399</p>
+<button onclick="addToCart('Daily Nude Set', 1399)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/736x/81/cc/08/81cc084d20c25032a5ff2c1c4988e8f9.jpg">
+<h3>Pink Glam Box</h3>
+<p>₹1699</p>
+<button onclick="addToCart('Pink Glam Box', 1699)">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://i.pinimg.com/1200x/a6/b0/59/a6b0597e2d5518cdfdbdda693061852d.jpg">
+<h3>Bridal Makeup Kit</h3>
+<p>₹2999</p>
+<button onclick="addToCart('Bridal Makeup Kit', 2999)">Add to Cart</button>
+</div>
+
+</div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 GlowUp Beauty</p>
+    <p>Instagram | Facebook | Twitter</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
